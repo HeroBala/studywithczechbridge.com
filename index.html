@@ -1,0 +1,489 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>StudyWithCzechBridge | Study in Czech Republic</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+<link rel="stylesheet" href="https://unpkg.com/aos@2.3.4/dist/aos.css"/>
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins',sans-serif;
+}
+
+html{
+    scroll-behavior:smooth;
+}
+
+body{
+    background:#f5f7fb;
+    color:#222;
+    line-height:1.7;
+}
+
+nav{
+    position:fixed;
+    top:0;
+    width:100%;
+    background:#fff;
+    padding:15px 8%;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    box-shadow:0 2px 20px rgba(0,0,0,.08);
+    z-index:999;
+}
+
+.logo{
+    font-size:24px;
+    font-weight:700;
+    color:#2563eb;
+}
+
+nav ul{
+    display:flex;
+    list-style:none;
+    gap:20px;
+}
+
+nav a{
+    text-decoration:none;
+    color:#333;
+    font-weight:500;
+}
+
+.hero{
+    background:linear-gradient(rgba(15,23,42,.75),rgba(37,99,235,.75)),
+    url('https://images.unsplash.com/photo-1523050854058-8df90110c9f1?q=80&w=1600');
+    background-size:cover;
+    background-position:center;
+    color:white;
+    min-height:100vh;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    text-align:center;
+    padding:100px 20px;
+}
+
+.hero-content{
+    max-width:900px;
+}
+
+.hero h1{
+    font-size:4rem;
+    margin-bottom:20px;
+}
+
+.hero p{
+    font-size:1.2rem;
+    margin-bottom:30px;
+}
+
+.btn{
+    display:inline-block;
+    background:#fbbf24;
+    color:#000;
+    padding:15px 30px;
+    text-decoration:none;
+    border-radius:10px;
+    font-weight:700;
+    margin:10px;
+}
+
+.container{
+    max-width:1200px;
+    margin:auto;
+    padding:80px 20px;
+}
+
+.section-title{
+    text-align:center;
+    margin-bottom:50px;
+    font-size:2.5rem;
+    color:#0f172a;
+}
+
+.grid{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+    gap:25px;
+}
+
+.card{
+    background:white;
+    padding:30px;
+    border-radius:15px;
+    box-shadow:0 10px 30px rgba(0,0,0,.08);
+    transition:.3s;
+}
+
+.card:hover{
+    transform:translateY(-5px);
+}
+
+.stats{
+    background:#2563eb;
+    color:white;
+}
+
+.stats-grid{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(200px,1fr));
+    gap:20px;
+    text-align:center;
+}
+
+.stat h2{
+    font-size:3rem;
+}
+
+.timeline .step{
+    background:white;
+    padding:20px;
+    margin:15px 0;
+    border-left:5px solid #2563eb;
+    border-radius:10px;
+    box-shadow:0 5px 20px rgba(0,0,0,.06);
+}
+
+.form-box{
+    background:white;
+    padding:40px;
+    border-radius:20px;
+    box-shadow:0 10px 30px rgba(0,0,0,.08);
+}
+
+input,select,textarea{
+    width:100%;
+    padding:15px;
+    margin:10px 0;
+    border:1px solid #ddd;
+    border-radius:10px;
+}
+
+button{
+    width:100%;
+    padding:15px;
+    background:#2563eb;
+    color:white;
+    border:none;
+    border-radius:10px;
+    cursor:pointer;
+    font-size:16px;
+}
+
+footer{
+    background:#0f172a;
+    color:white;
+    text-align:center;
+    padding:50px 20px;
+}
+
+.socials a{
+    color:white;
+    font-size:24px;
+    margin:0 10px;
+}
+
+.whatsapp{
+    position:fixed;
+    right:20px;
+    bottom:20px;
+    width:60px;
+    height:60px;
+    background:#25D366;
+    color:white;
+    border-radius:50%;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    font-size:30px;
+    text-decoration:none;
+    box-shadow:0 5px 20px rgba(0,0,0,.3);
+}
+
+@media(max-width:768px){
+    nav ul{
+        display:none;
+    }
+
+    .hero h1{
+        font-size:2.5rem;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<nav>
+    <div class="logo">StudyWithCzechBridge</div>
+
+    <ul>
+        <li><a href="#about">About</a></li>
+        <li><a href="#services">Services</a></li>
+        <li><a href="#programs">Programs</a></li>
+        <li><a href="#process">Process</a></li>
+        <li><a href="#apply">Apply</a></li>
+    </ul>
+</nav>
+
+<section class="hero">
+    <div class="hero-content" data-aos="fade-up">
+        <h1>Study in the Czech Republic</h1>
+
+        <p>
+            Free consultation, university admission support,
+            visa guidance, and student relocation assistance.
+        </p>
+
+        <a href="#apply" class="btn">Free Consultation</a>
+        <a href="#services" class="btn">Explore Services</a>
+    </div>
+</section>
+
+<section class="container stats">
+    <div class="stats-grid">
+        <div class="stat">
+            <h2>500+</h2>
+            <p>Students Assisted</p>
+        </div>
+
+        <div class="stat">
+            <h2>95%</h2>
+            <p>Success Rate</p>
+        </div>
+
+        <div class="stat">
+            <h2>50+</h2>
+            <p>Programs</p>
+        </div>
+
+        <div class="stat">
+            <h2>10+</h2>
+            <p>Partner Institutions</p>
+        </div>
+    </div>
+</section>
+
+<section class="container" id="about">
+    <h2 class="section-title">Why Study in Czech Republic?</h2>
+
+    <div class="grid">
+        <div class="card" data-aos="fade-up">
+            <h3>🎓 European Education</h3>
+            <p>Globally recognized universities and degrees.</p>
+        </div>
+
+        <div class="card" data-aos="fade-up">
+            <h3>💰 Affordable Tuition</h3>
+            <p>Lower tuition and living costs than Western Europe.</p>
+        </div>
+
+        <div class="card" data-aos="fade-up">
+            <h3>🌍 Schengen Access</h3>
+            <p>Study in the heart of Europe.</p>
+        </div>
+
+        <div class="card" data-aos="fade-up">
+            <h3>💼 Career Opportunities</h3>
+            <p>Internship and international job opportunities.</p>
+        </div>
+    </div>
+</section>
+
+<section class="container" id="services">
+    <h2 class="section-title">Our Services</h2>
+
+    <div class="grid">
+        <div class="card">📚 University Selection</div>
+        <div class="card">📄 Document Support</div>
+        <div class="card">🛂 Visa Assistance</div>
+        <div class="card">🏠 Accommodation Help</div>
+        <div class="card">✈️ Travel Support</div>
+        <div class="card">💬 Free Consultation</div>
+    </div>
+</section>
+
+<section class="container" id="programs">
+    <h2 class="section-title">Popular Study Programs</h2>
+
+    <div class="grid">
+        <div class="card">Business & Economics</div>
+        <div class="card">Computer Science</div>
+        <div class="card">Engineering</div>
+        <div class="card">Agriculture</div>
+        <div class="card">Medicine</div>
+        <div class="card">Social Sciences</div>
+    </div>
+</section>
+
+<section class="container" id="process">
+    <h2 class="section-title">Application Process</h2>
+
+    <div class="timeline">
+        <div class="step">1️⃣ Free Consultation</div>
+        <div class="step">2️⃣ University Selection</div>
+        <div class="step">3️⃣ Document Preparation</div>
+        <div class="step">4️⃣ University Application</div>
+        <div class="step">5️⃣ Admission Letter</div>
+        <div class="step">6️⃣ Visa Application</div>
+        <div class="step">7️⃣ Travel to Czech Republic</div>
+    </div>
+</section>
+
+<section class="container">
+    <h2 class="section-title">Student Testimonials</h2>
+
+    <div class="grid">
+        <div class="card">
+            ⭐⭐⭐⭐⭐<br><br>
+            "The entire process was smooth and professional."
+            <br><br>
+            <strong>Ahmed - Bangladesh</strong>
+        </div>
+
+        <div class="card">
+            ⭐⭐⭐⭐⭐<br><br>
+            "Excellent visa and admission support."
+            <br><br>
+            <strong>Sarah - Pakistan</strong>
+        </div>
+
+        <div class="card">
+            ⭐⭐⭐⭐⭐<br><br>
+            "Highly recommended consultancy service."
+            <br><br>
+            <strong>Rahul - India</strong>
+        </div>
+    </div>
+</section>
+
+<section class="container" id="apply">
+    <h2 class="section-title">Free Consultation Form</h2>
+
+    <div class="form-box">
+
+        <form action="https://api.web3forms.com/submit" method="POST">
+
+            <input
+                type="hidden"
+                name="access_key"
+                value="a4534d7a-b3d9-44fb-8624-5979a4dc24f5">
+
+            <input
+                type="hidden"
+                name="subject"
+                value="New Student Application">
+
+            <input
+                type="text"
+                name="name"
+                placeholder="Full Name"
+                required>
+
+            <input
+                type="email"
+                name="email"
+                placeholder="Email Address"
+                required>
+
+            <input
+                type="text"
+                name="phone"
+                placeholder="Phone Number">
+
+            <select name="program">
+                <option>Business</option>
+                <option>Computer Science</option>
+                <option>Engineering</option>
+                <option>Agriculture</option>
+                <option>Medicine</option>
+            </select>
+
+            <textarea
+                rows="5"
+                name="message"
+                placeholder="Tell us about your study plans"></textarea>
+
+            <button type="submit">
+                Submit Application
+            </button>
+
+        </form>
+
+    </div>
+</section>
+
+<section class="container">
+    <h2 class="section-title">Frequently Asked Questions</h2>
+
+    <div class="card">
+        <strong>Can I study without IELTS?</strong>
+        <p>Some universities accept alternative English proficiency proof.</p>
+    </div>
+
+    <br>
+
+    <div class="card">
+        <strong>How much does studying cost?</strong>
+        <p>Costs vary by university and program.</p>
+    </div>
+
+    <br>
+
+    <div class="card">
+        <strong>Can I work while studying?</strong>
+        <p>International students may work according to Czech regulations.</p>
+    </div>
+</section>
+
+<footer>
+    <h2>StudyWithCzechBridge</h2>
+
+    <p>Your trusted gateway to studying in Europe.</p>
+
+    <br>
+
+    <p>📧 info@studywithczechbridge.com</p>
+    <p>📧 admission@studywithczechbridge.com</p>
+    <p>📧 support@studywithczechbridge.com</p>
+
+    <br>
+
+    <div class="socials">
+        <a href="#"><i class="fab fa-facebook"></i></a>
+        <a href="#"><i class="fab fa-instagram"></i></a>
+        <a href="#"><i class="fab fa-linkedin"></i></a>
+        <a href="#"><i class="fab fa-youtube"></i></a>
+    </div>
+
+    <br>
+
+    <p>© 2026 StudyWithCzechBridge. All Rights Reserved.</p>
+</footer>
+
+<a
+    href="https://wa.me/420123456789"
+    class="whatsapp"
+    target="_blank">
+    <i class="fab fa-whatsapp"></i>
+</a>
+
+<script src="https://unpkg.com/aos@2.3.4/dist/aos.js"></script>
+<script>
+AOS.init({
+    duration:1000,
+    once:true
+});
+</script>
+
+</body>
+</html>
